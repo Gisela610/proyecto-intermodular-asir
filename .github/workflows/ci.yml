@@ -1,1 +1,30 @@
+name: Publicar documentación
 
+on:
+  push:
+      branches:
+        - main
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v5
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: 3.x
+
+      - name: Instalar MkDocs Material
+        run: pip install mkdocs-material
+
+      - name: Generar página web
+        run: mkdocs build

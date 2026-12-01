@@ -1,6 +1,6 @@
 name: Publicar documentación
 
-on:
+"on":
   push:
       branches:
         - main

@@ -1,1 +1,8 @@
+site_name: Proyecto Intermodular - ASIR
+site_description: Documentación técnica del Proyecto Intermodular de ASIR
 
+docs_dir: docs
+
+theme:
+  name: material
+  language: es
